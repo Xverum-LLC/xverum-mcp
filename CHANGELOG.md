@@ -5,6 +5,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 Maintained by Erez Bilu (erez.bilu@xverum.com).
 
+## [2.4.1] — 2026-11-03
+
+Published to the MCP Registry and to GitHub directly, not from a tag here. No server change:
+prod still reports `serverInfo.version` 2.4.0.
+
+### Changed
+- `server.json` package points to `@xverum/mcp` 1.0.3 (was 1.0.2)
+- `package.json`: added `publishConfig` (`"access": "public"`) for the scoped npm publish
+
 ## [2.4.0] — 2026-11-01
 
 ### Added
@@ -30,7 +39,7 @@ Maintained by Erez Bilu (erez.bilu@xverum.com).
 
 ### Changed
 - Server now exposes five tools (was three)
-- `server.json` version bumped to 2.3.0
+- `server.json` version bumped to 2.3.1
 
 ## [2.2.7] — 2026-09-17
 

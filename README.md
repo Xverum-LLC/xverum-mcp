@@ -195,9 +195,12 @@ Each response reports `credits_used` and `credits_remaining`.
 ## Privacy & security
 
 - Authentication is handled via OAuth — no API keys are stored or transmitted in config files.
-- The server exposes exactly the nine tools listed above. It cannot write, delete, or take
-  any action on your behalf.
+- The server exposes exactly the nine tools listed above. They read data and cannot write
+  or delete anything, but most calls spend credits from your balance (see
+  [Credits](#credits)). That's why they aren't marked read-only, and your client may ask
+  before each call.
 - Profile data comes from Xverum's licensed professional-profiles dataset.
+- [Privacy policy](https://www.xverum.com/privacy-policy/)
 
 ## Links
 
@@ -208,5 +211,3 @@ Each response reports `credits_used` and `credits_remaining`.
 
 Questions or issues: open an issue on this repo, or contact us via
 [agentic.support@xverum.com](mailto:agentic.support@xverum.com).
-
-[![smithery badge](https://smithery.ai/badge/xverum/xverum-mcp)](https://smithery.ai/servers/xverum/xverum-mcp)

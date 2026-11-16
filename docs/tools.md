@@ -1,6 +1,7 @@
 # Tools reference
 
-The server exposes exactly nine tools. All are read-only.
+The server exposes exactly nine tools. None writes or deletes data. Calls may spend
+credits, so every tool is annotated `readOnlyHint: false`, `destructiveHint: false`.
 
 ---
 
@@ -149,7 +150,6 @@ enrich_person_xverum("482910371")
     }
   ],
   "about_me": "Building production ML systems at scale.",
-  "seniority": "senior",
   "credits_used": 4,
   "credits_remaining": 4995,
   "request_id": "1a2b3c4d5e6f7081"
@@ -162,15 +162,13 @@ enrich_person_xverum("482910371")
 
 Predict how likely one person is to change role, before they declare they are open
 to work — for outreach timing in recruiting, champion-departure alerts in sales, and
-talent-movement analysis. 
-
-
+talent-movement analysis.
 
 ### Parameters
 
-| Parameter | Location | Required | Description |
+| Parameter | Type | Required | Description |
 |-----------|----------|----------|-------------|
-| `id` | path | yes | Opaque profile id, e.g. from `ProfileCard.id` |
+| `id` | string | yes | Opaque profile id, e.g. from `ProfileCard.id` |
 
 ### Returns
 

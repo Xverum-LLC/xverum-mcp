@@ -15,7 +15,7 @@ the MCP server connects an account, it does not create one.
 claude mcp add --transport http xverum https://mcp.xverum.com/mcp
 ```
 
-Verify with `/mcp` — you should see `xverum` with five tools.
+Verify with `/mcp` — you should see `xverum` with nine tools.
 
 ### Cursor
 
@@ -97,11 +97,10 @@ Then drill into any result:
 
 ## What it costs
 
-Calls draw down your account's credit balance: **1 credit per search result**
-(people or companies), **4 credits per full profile or company enrichment**,
-and **10 credits per job-change prediction score**. Each response reports
-`credits_used` and `credits_remaining` so your assistant can tell you what a
-query cost.
+Calls draw down your account's credit balance. See the
+[per-tool credit costs](../README.md#credits) in the README. Each response
+reports `credits_used` and `credits_remaining` so your assistant can tell you
+what a query cost.
 
 ## Next
 

@@ -37,7 +37,7 @@ Parameters: query (string, required), page (integer, optional), page_size (integ
 ### enrich_company_xverum
 Pull the full record for one company by id: description, industry, size, location, and key details. Use after search_company_xverum to complete an account, prospect, or research record. Cost: 4 credits per full company.
 
-Parameters: id (string, required).
+Parameters: company_id (string, required).
 
 ### get_email_xverum
 Get the verified business email address for one person by id. Returns only business addresses — no personal mailboxes. Charged only when an email is held (2 credits); free when nothing is found. Use after search_people_xverum to get contact information for a candidate or prospect. Cost: 2 credits when found, 0 when not found.
@@ -89,7 +89,8 @@ JSON config (Cursor, VS Code, other clients):
 
 ## Links
 
-- Website: https://xverum.com
+- Website: https://ask.xverum.com
+- Docs: https://ask.xverum.com/docs/mcp-server
 - Quickstart: https://github.com/Xverum-LLC/xverum-mcp/blob/main/docs/quickstart.md
 - Tools reference: https://github.com/Xverum-LLC/xverum-mcp/blob/main/docs/tools.md
 - Authentication: https://github.com/Xverum-LLC/xverum-mcp/blob/main/docs/authentication.md

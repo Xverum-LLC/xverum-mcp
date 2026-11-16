@@ -4,14 +4,18 @@
   "product_url": "https://ask.xverum.com/",
   "pricing_url": "https://ask.xverum.com/pricing",
   "currency": "USD",
-  "updated": "2026-10-29",
+  "updated": "2026-11-01",
   "unit": "credit",
   "unit_costs": [
     { "operation": "search_people_xverum",         "credits": 1,  "note": "per result" },
     { "operation": "enrich_person_xverum",          "credits": 4,  "note": "per full profile" },
     { "operation": "predict_job_change_xverum",     "credits": 10, "note": "per score, people only" },
     { "operation": "search_company_xverum",         "credits": 1,  "note": "per result" },
-    { "operation": "enrich_company_xverum",         "credits": 4,  "note": "per full company" }
+    { "operation": "enrich_company_xverum",         "credits": 4,  "note": "per full company" },
+    { "operation": "get_email_xverum",              "credits": 2,  "note": "per person, only when found" },
+    { "operation": "get_phone_xverum",             "credits": 6,  "note": "per person, only when found" },
+    { "operation": "find_person_by_email_xverum", "credits": 1,  "note": "per match, free when no match" },
+    { "operation": "find_person_by_phone_xverum", "credits": 1,  "note": "per match, free when no match" }
   ],
   "plans": [
     {
