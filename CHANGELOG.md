@@ -5,14 +5,43 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 Maintained by Erez Bilu (erez.bilu@xverum.com).
 
+## [Unreleased]
+
+## [2.4.2] — 2026-11-30
+
+### Changed
+- `server.json` version bumped to 2.4.2
+- `server.json` package points to `@xverum/mcp` 1.0.4 (was 1.0.3)
+- `package.json` version bumped to 1.0.4 (was 1.0.3). Glama reads it; npm shows it once 1.0.4 is published
+- `docs/tools.md` and `README.md` describe every tool as read-only again (2.4.1 said `readOnlyHint: false`), as the server advertises
+
+### Removed
+- `classification_degraded` error from `docs/troubleshooting.md`: the server no longer sends it. A query-parser outage is `upstream_unavailable`
+
 ## [2.4.1] — 2026-11-03
 
 Published to the MCP Registry and to GitHub directly, not from a tag here. No server change:
 prod still reports `serverInfo.version` 2.4.0.
 
+### Added
+- `LICENSE` (MIT)
+- Privacy policy link in `README.md`
+- Docs link (`https://ask.xverum.com/docs/mcp-server`) in `llms.txt`
+
 ### Changed
 - `server.json` package points to `@xverum/mcp` 1.0.3 (was 1.0.2)
-- `package.json`: added `publishConfig` (`"access": "public"`) for the scoped npm publish
+- `package.json` version bumped to 1.0.3 (was 1.0.2)
+- `server.json` version bumped to 2.4.1
+- `README.md` and `docs/tools.md`: tools no longer described as read-only; annotated `readOnlyHint: false`, `destructiveHint: false`, since calls spend credits
+- `docs/quickstart.md`: nine tools (was five); credit costs link to the README
+- `llms.txt`: `enrich_company_xverum` parameter is `company_id` (was `id`); Website link is `https://ask.xverum.com` (was `https://xverum.com`)
+- `docs/tools.md`: the `predict_job_change_xverum` parameter table lists the type instead of the location; `seniority` dropped from the `enrich_person_xverum` example response (it is never returned)
+- `.gitignore` ignores `.DS_Store`, `.claude/` and `key.pem`
+
+### Removed
+- `invalid_api_key` row from `docs/troubleshooting.md` (OAuth only, no API keys)
+- `package-lock.json`
+- Smithery badge from `README.md`
 
 ## [2.4.0] — 2026-11-01
 
@@ -31,15 +60,26 @@ prod still reports `serverInfo.version` 2.4.0.
 
 ## [2.3.1] — 2026-09-29
 
+### Changed
+- `server.json` package points to `@xverum/mcp` 1.0.2 (was 1.0.1)
+- `package.json`: added `publishConfig` (`"access": "public"`) for the scoped npm publish
+- `server.json` version bumped to 2.3.1
+
+## [2.3.0] — 2026-09-29
+
 ### Added
 - `search_company_xverum` tool: search 54M company records with a natural-language query. Returns ranked company summary cards with id, name, headquarters, industry, employee count, website and founding year. Cost: 1 credit per result
 - `enrich_company_xverum` tool: get the full record for one company by id — description, specialties, office locations, organisation type and follower count. Cost: 4 credits per company
 - Company tool sections added to `docs/tools.md`, `llms.txt` and `README.md`
+- "Ask for companies" section in `docs/quickstart.md`
+- `glama.json` (Glama maintainers)
 - Examples 4 and 5 (company search and company enrichment) added to README
 
 ### Changed
-- Server now exposes five tools (was three)
-- `server.json` version bumped to 2.3.1
+- Server now exposes five tools (was three); `docs/quickstart.md` credit costs cover companies
+- `package.json` description now "Find and enrich people from 750M professional profiles, with Next Move Signal job-change scores."; keywords add `company-search`, `company-enrichment`, `market-research`, `job-change-prediction` and `next-move-signal`
+- `package.json` version bumped to 1.0.2 (was 1.0.1)
+- `server.json` version bumped to 2.3.0
 
 ## [2.2.7] — 2026-09-17
 
@@ -58,16 +98,18 @@ prod still reports `serverInfo.version` 2.4.0.
 
 ## [2.2.5] — 2026-09-15
 
+### Added
+- No-prediction example in `docs/tools.md` (`credits_used: 0`)
+- Example 3 (predict job changes) in README
+
 ### Changed
-- `docs/tools.md` predict_job_change section rewritten with accurate response schema (`has_prediction`, `score`, `signal_date`, `reasoning`)
-- Added no-prediction example (free, `credits_used: 0`)
-- Added Example 3 (predict job changes) to README
+- `docs/tools.md` predict_job_change section rewritten with accurate response schema (`has_prediction`, `score`, `signal_date`, `reasoning`); no-prediction responses and deduped retries are free
 - Registry version aligned with repo `server.json`
 
 ## [2.2.4] — 2026-09-14
 
 ### Changed
-- npm package version in `server.json` updated from `1.0.0` to `1.0.1`
+- `server.json` package points to `@xverum/mcp` 1.0.1 (was 1.0.0)
 
 ## [2.2.3] — 2026-09-14
 
@@ -76,26 +118,16 @@ prod still reports `serverInfo.version` 2.4.0.
 
 ## [2.2.2] — 2026-09-14
 
-### Added
-- `predict_job_change_xverum` tool: full response schema with `has_prediction`, `score`, `signal_date`, and `reasoning` fields
-- No-prediction responses are free (0 credits); deduped retries are also free
-- Example 3 (predict job changes) added to README
-
 ### Changed
-- npm package consolidated to `@xverum/mcp` (scoped); `xverum-mcp` is deprecated and redirects to `@xverum/mcp`
-- MCP Registry packages entry now declares `@xverum/mcp` v1.0.1
+- npm package consolidated to `@xverum/mcp` (scoped); `xverum-mcp` is deprecated and redirects to `@xverum/mcp`. `server.json` package points to `@xverum/mcp` 1.0.0 (was `xverum-mcp` 1.0.1)
+- `package.json` renamed to `@xverum/mcp`, version 1.0.1 (was `xverum-mcp` 1.0.2)
+- `package.json` `homepage` is `https://ask.xverum.com/docs/mcp-server` (was `https://ask.xverum.com`)
 - `websiteUrl` corrected to `https://ask.xverum.com/docs/mcp-server` (was `ask.xverum.com`)
-- Registry version aligned with repo `server.json`
-
-### Fixed
-- `docs/tools.md` predict_job_change section rewritten with accurate response schema
-- `invalid_api_key` error row removed from authentication.md (OAuth only, no API keys)
 
 ## [2.2.1] — 2026-09-10
 
 ### Changed
-- `websiteUrl` in server.json pointed at docs page (`ask.xverum.com/docs/mcp-server`)
-- Registry packages entry switched from `xverum-mcp` to `@xverum/mcp`
+- `server.json` version bumped to 2.2.1
 
 ## [2.2.0] — 2026-09-09
 

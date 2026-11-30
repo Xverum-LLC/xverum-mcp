@@ -1,7 +1,7 @@
 # Tools reference
 
-The server exposes exactly nine tools. None writes or deletes data. Calls may spend
-credits, so every tool is annotated `readOnlyHint: false`, `destructiveHint: false`.
+The server exposes exactly nine tools. All are read-only: none changes or deletes
+data. Most calls spend credits from your balance; each tool lists its cost.
 
 ---
 
@@ -168,7 +168,7 @@ talent-movement analysis.
 
 | Parameter | Type | Required | Description |
 |-----------|----------|----------|-------------|
-| `id` | string | yes | Opaque profile id, e.g. from `ProfileCard.id` |
+| `id` | string | yes | Profile id from a `search_people_xverum` result |
 
 ### Returns
 

@@ -195,10 +195,10 @@ Each response reports `credits_used` and `credits_remaining`.
 ## Privacy & security
 
 - Authentication is handled via OAuth — no API keys are stored or transmitted in config files.
-- The server exposes exactly the nine tools listed above. They read data and cannot write
-  or delete anything, but most calls spend credits from your balance (see
-  [Credits](#credits)). That's why they aren't marked read-only, and your client may ask
-  before each call.
+- The server exposes exactly the nine tools listed above. All are read-only: they cannot
+  change or delete anything. Most calls spend credits from your balance (see
+  [Credits](#credits)). Because the tools are read-only, your client may run them
+  without asking you first, so calls can spend credits without a prompt.
 - Profile data comes from Xverum's licensed professional-profiles dataset.
 - [Privacy policy](https://www.xverum.com/privacy-policy/)
 

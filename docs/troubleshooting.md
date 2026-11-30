@@ -30,7 +30,6 @@ Errors your assistant should stop on:
 | `account_not_authorized` | Account isn't entitled to this API — contact us. |
 | `rate_limited` | Over the per-key limit. Back off for the `Retry-After` interval. |
 | `upstream_unavailable` / `search_unavailable` / `auth_unavailable` | Temporary service issue. Retry with backoff. |
-| `classification_degraded` | Query understanding is degraded. Retry with backoff. |
 
 ## Getting help
 
