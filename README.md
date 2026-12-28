@@ -13,8 +13,6 @@
 ![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-blueviolet)
 ![Claude Ready](https://img.shields.io/badge/Claude-Ready-orange)
 ![OpenAI Compatible](https://img.shields.io/badge/OpenAI-Compatible-lightgrey)
-![GDPR Compliant](https://img.shields.io/badge/GDPR-Compliant-green)
-![CCPA Compliant](https://img.shields.io/badge/CCPA-Compliant-green)
 
 Find and enrich the right people and companies from 750M professional profiles and 54M company profiles. Search in plain English: people by role, seniority, skills, industry, and location, and companies by industry, size, and location. Pull full profiles for people and companies. For people, get 200M+ verified business emails and phone numbers, and see who’s likely to change jobs next with Next Move Signal. Built for AI agents and products: sourcing candidates, building lead lists, and researching markets and accounts.
 
@@ -199,8 +197,18 @@ Each response reports `credits_used` and `credits_remaining`.
   change or delete anything. Most calls spend credits from your balance (see
   [Credits](#credits)). Because the tools are read-only, your client may run them
   without asking you first, so calls can spend credits without a prompt.
-- Profile data comes from Xverum's licensed professional-profiles dataset.
-- [Privacy policy](https://www.xverum.com/privacy-policy/)
+- **Sources of data:** We collect data (personal professional profiles, Business emails, and
+  Business phone numbers) from both publicly available sources (web pages) and licensed
+  third-party data providers.
+- **Legal basis:** Where a legal basis is required under applicable law, we rely on our
+  legitimate interests and those of our customers (Article 6(1)(f) GDPR). We also rely on
+  statutory exclusions or exemptions for publicly available information.
+- **Opt-out:** Data subjects may ask to exercise their right to remove his/her personal data
+  from the database by sending an email to a designated email address
+  ([privacy@xverum.us](mailto:privacy@xverum.us)) or by filling out such a request via the
+  website (Do Not Sell or Share My Personal Info form). We reply to such a request within the
+  timeframe required under applicable law.
+- Full details can be found in our [Privacy Policy](https://xverum.com/privacy-policy).
 
 ## Links
 

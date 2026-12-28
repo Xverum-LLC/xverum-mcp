@@ -7,6 +7,21 @@ Maintained by Erez Bilu (erez.bilu@xverum.com).
 
 ## [Unreleased]
 
+## [2.4.3] — 2026-12-28
+
+### Added
+- `README.md` Privacy & security: data sources, legal basis (Article 6(1)(f) GDPR) and opt-out
+  (privacy@xverum.us) statements, and a closing sentence linking the Privacy Policy
+
+### Changed
+- `server.json` version bumped to 2.4.3
+
+### Removed
+- `README.md` "Profile data comes from Xverum's licensed professional-profiles dataset" bullet,
+  replaced by the data-sources statement
+- `README.md` bare "Privacy policy" link bullet, folded into the new closing sentence
+- GDPR Compliant and CCPA Compliant badges from `README.md`
+
 ## [2.4.2] — 2026-11-30
 
 ### Changed
